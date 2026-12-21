@@ -1,5 +1,7 @@
 # Distributed rate limiter
 
+[![Tests](https://github.com/mahadsheikh644-ui/ratelimiter/actions/workflows/ci.yml/badge.svg)](https://github.com/mahadsheikh644-ui/ratelimiter/actions/workflows/ci.yml)
+
 **One request limit, shared by every copy of an API.** Built with Redis, a Lua script and Python,
 with a ready-made FastAPI dependency.
 
