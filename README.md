@@ -107,6 +107,10 @@ script, Redis down or silent, and the API's headers and status codes.
   as Redis not answering, so by default those requests go through. Raise `connections` or `wait`, or
   use `fail_open=False`, where that matters.
 - **One Redis server.** If it restarts, every bucket starts full again.
+- **Clock changes.** If the Redis server's clock is set back, buckets stop refilling for about that
+  long; if it jumps forward, they refill early, but never above `capacity`.
+- **Headers on custom responses.** FastAPI adds the `X-RateLimit-*` headers to ordinary replies, but
+  not when a route returns its own `Response` object. The limit and the 429 reply still work there.
 - **Trust your proxy.** The caller's address is only right if the API can't be reached except
   through a proxy that sets `X-Forwarded-For` itself, as the demo's Nginx does.
 - Not included: Redis Cluster testing, a sliding window option, an admin page.
