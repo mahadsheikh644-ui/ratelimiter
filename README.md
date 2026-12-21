@@ -115,7 +115,7 @@ script, Redis down or silent, and the API's headers and status codes.
   through a proxy that sets `X-Forwarded-For` itself, as the demo's Nginx does.
 - Not included: Redis Cluster testing, a sliding window option, an admin page.
 
-## What I can build for you
+## Need this on your API?
 
-**Protection for an API or website under load.** Fair limits per customer or plan, protection
-against password guessing and scraping, and limits that hold when you run several servers.
+I can add limits per customer or plan to an API you already run, and slow down password guessing and
+scraping.
